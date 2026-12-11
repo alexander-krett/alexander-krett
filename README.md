@@ -1,136 +1,22 @@
-# Hi, I'm Alexander 👋
+# Alexander Krett
 
-**M.S. Computer Science @ Worcester Polytechnic Institute**  
-Researching **AI safety, medical AI, LLM robustness, and representation engineering**.
+<img src="./mountain.png" align="right" width="29%" alt="">
 
-My background spans **computer science, biochemistry, mathematics, and pharmaceutical R&D**. Before starting my M.S., I spent two years working in R&D at Novo Nordisk, where I also developed Python tools for scientific data processing and automation.
+I’m a thesis-based M.S. student in computer science at **Worcester Polytechnic Institute**. I study language model reliability in Dr. Walter Gerych’s group, with interests in medical AI and representation engineering.
 
-Currently, I'm particularly interested in understanding **where learned behaviors are represented inside neural networks and whether those behaviors can be identified, manipulated, or removed while preserving model capabilities**.
+I came to machine learning through biochemistry and two years in pharmaceutical R&D at Novo Nordisk. There, I built scientific software that reduced data processing time from roughly eight hours to fifteen minutes.
 
----
+[Portfolio](https://alexander-krett.github.io/) · [Academic CV](https://alexander-krett.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/akrett/) · [Hugging Face](https://huggingface.co/akrett) · [Email](mailto:akrett@wpi.edu)
 
-## 🔬 Current Research Interests
+## Selected work
 
-### AI Safety
+- **[LFM3 structured extraction](https://huggingface.co/akrett/LFM3-1.7B-extraction)** — I fine-tuned a 1.7B model to turn documents into JSON and tested [three GGUF versions](https://huggingface.co/akrett/LFM3-1.7B-extraction-GGUF) offline on Apple Silicon.
+- **[TI-84 Plus CE Pathfinder](https://github.com/alexander-krett/ti84ce-maze-pathfinder-cs5084)** — Five search algorithms, one C implementation that runs on a calculator and in the browser. [Try a maze](https://alexander-krett.github.io/ti84ce-maze-pathfinder-cs5084/).
+- **[ResumeLens AI](https://github.com/derickhoward09/DS_553_Case_Study_04)** — I worked on inference routing and failover for our team’s containerized résumé review tool.
+- **[DealOne](https://github.com/alexanderruse/DealOne)** — I built product-link watches and checkout previews for our HackUMass team’s price tracker and sandbox checkout demo.
 
-- Subliminal learning and trait transmission
-- Model bias and debiasing
-- Representation engineering
-- Activation steering
-- Mechanistic analysis of learned behaviors
+## How I work
 
-### Medical AI
+At WPI, I use PyTorch, CUDA, and Slurm to run reproducible experiments on the Turing cluster. At home, I automate a two-node Proxmox lab with Ansible. Away from my desk, I hike, climb, and kayak around New England.
 
-- Clinical language models
-- LLM decision-making robustness
-- Perturbation sensitivity
-- Biomedical NLP
-
-### Machine Learning Systems
-
-- PyTorch forward hooks and activation analysis
-- GPU and HPC experimentation
-- LLM evaluation pipelines
-- Local model inference and deployment
-
----
-
-## 🎓 Currently
-
-**M.S. in Computer Science**  
-**Worcester Polytechnic Institute**
-
-I'm currently conducting research with **Dr. Walter Gerych's research group**, working on problems involving medical AI, LLM robustness, and AI safety.
-
----
-
-## 🧪 Background
-
-Before moving fully into computer science, I worked as a **Research Associate in R&D at Novo Nordisk**, supporting nonclinical and bioanalytical research.
-
-My work included:
-
-- LC-MS/MS and HPLC analysis
-- Pharmacokinetic data analysis
-- Experimental design
-- Scientific data processing
-- Python-based QC and automation pipelines
-
-I previously earned a **B.S. in Biochemistry with a minor in Mathematics**.
-
-That background continues to influence the kinds of computational problems I find most interesting, particularly where machine learning intersects with biology, medicine, and scientific research.
-
----
-
-## 💻 Technologies
-
-### Machine Learning & AI
-
-`Python` `PyTorch` `Transformers` `Hugging Face` `scikit-learn`
-
-`LoRA` `QLoRA` `RAG` `Embeddings` `LLM Evaluation`
-
-### Scientific Computing
-
-`NumPy` `pandas` `GraphPad Prism` `Data Analysis`
-
-### Systems & Infrastructure
-
-`Linux` `Ubuntu` `Docker` `Proxmox` `Git` `Slurm` `HPC`
-
-### Networking / Homelab
-
-`Tailscale` `OpenVPN` `AdGuard Home` `dnsdist` `Samba`
-
----
-
-## 🖥️ Homelab
-
-Outside of research, I spend a lot of time experimenting with systems infrastructure and local AI.
-
-My homelab includes:
-
-- Multi-node **Proxmox** infrastructure
-- Linux servers
-- Local LLM inference
-- GPU experimentation
-- Self-hosted DNS
-- VPN infrastructure
-- NAS and storage services
-- Containerized applications
-
-I enjoy understanding the entire stack, from the model running on the GPU down to the operating system and network underneath it.
-
----
-
-## 🧠 Areas I'm Exploring
-
-```text
-AI Safety
-├── Subliminal Learning
-├── Representation Engineering
-├── Activation Steering
-├── Model Debiasing
-└── Mechanistic Interpretability
-
-Medical AI
-├── Clinical LLMs
-├── Biomedical NLP
-├── Perturbation Sensitivity
-└── Decision-Making Robustness
-
-ML Systems
-├── PyTorch
-├── GPU / HPC Computing
-├── Local LLM Deployment
-└── Evaluation Pipelines
-```
-
----
-
-
-## 🌲 Outside of Research
-
-Outside of research and computing, I'm into **CrossFit, hiking, climbing, and kayaking**, and I spend a fair amount of time exploring New England.
-
-I'm always interested in interesting research problems, unusual ML experiments, and systems projects.
+I’m exploring PhD opportunities and summer internships in machine learning research and engineering.
