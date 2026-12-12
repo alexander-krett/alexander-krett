@@ -12,8 +12,6 @@ I came to machine learning through biochemistry and two years in pharmaceutical 
 
 **[TI-84 Plus CE Pathfinder](https://github.com/alexander-krett/ti84ce-maze-pathfinder-cs5084)**<br>Five search algorithms in one C implementation that runs on a calculator and in the browser. [Try a maze](https://alexander-krett.github.io/ti84ce-maze-pathfinder-cs5084/).
 
-<a href="https://alexander-krett.github.io/ti84ce-maze-pathfinder-cs5084/"><img src="./pathfinder.webp" width="480" alt="Open the pathfinder demo. Screenshot of a finished A* search, with the path in yellow and explored cells in orange."></a>
-
 **[ResumeLens AI](https://github.com/derickhoward09/DS_553_Case_Study_04)**<br>I worked on inference routing and failover for our team’s containerized résumé review tool.
 
 **[DealOne](https://github.com/alexanderruse/DealOne)**<br>I built product-link watches and checkout previews for our HackUMass team’s price tracker and sandbox checkout demo.
